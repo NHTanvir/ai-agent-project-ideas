@@ -1,0 +1,45 @@
+name: Idea
+description: Suggest a new AI agent project idea
+title: "Idea: "
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Title
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What goes wrong today, and who has it?
+    validations:
+      required: true
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Difficulty
+      options: [beginner, intermediate, advanced]
+    validations:
+      required: true
+  - type: dropdown
+    id: local_llm
+    attributes:
+      label: Can it be built with a local model?
+      options: ["yes", "no"]
+    validations:
+      required: true
+  - type: dropdown
+    id: data_leaves_machine
+    attributes:
+      label: Does data leave the machine?
+      options: ["no", "yes"]
+    validations:
+      required: true
+  - type: textarea
+    id: done_when
+    attributes:
+      label: Done when
+      description: Three checks someone could run to say it works.
+    validations:
+      required: true
