@@ -1,0 +1,1531 @@
+[
+  {
+    "slug": "access-review-assistant",
+    "title": "Access review assistant",
+    "category": "security-and-privacy",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "access-control",
+      "compliance",
+      "pii"
+    ],
+    "path": "ideas/security-and-privacy/access-review-assistant.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "alert-noise-reducer",
+    "title": "Alert noise reducer",
+    "category": "devops-and-automation",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "monitoring",
+      "alerts"
+    ],
+    "path": "ideas/devops-and-automation/alert-noise-reducer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "alt-text-writer",
+    "title": "Alt text writer",
+    "category": "writing-and-content",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "accessibility",
+      "images"
+    ],
+    "path": "ideas/writing-and-content/alt-text-writer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "api-docs-from-code",
+    "title": "API docs from code",
+    "category": "software-development",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "documentation"
+    ],
+    "path": "ideas/software-development/api-docs-from-code.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "blog-outline-generator",
+    "title": "Blog outline generator",
+    "category": "writing-and-content",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "writing",
+      "outlines"
+    ],
+    "path": "ideas/writing-and-content/blog-outline-generator.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "browser-task-automation-agent",
+    "title": "Browser task automation agent",
+    "category": "devops-and-automation",
+    "difficulty": "advanced",
+    "local_llm": false,
+    "cost": "paid",
+    "data_leaves_machine": true,
+    "tags": [
+      "browser",
+      "automation",
+      "agents"
+    ],
+    "path": "ideas/devops-and-automation/browser-task-automation-agent.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "budget-variance-explainer",
+    "title": "Budget variance explainer",
+    "category": "business-and-finance",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "finance",
+      "reporting",
+      "money"
+    ],
+    "path": "ideas/business-and-finance/budget-variance-explainer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "bug-report-triager",
+    "title": "Bug report triager",
+    "category": "software-development",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "issues",
+      "triage"
+    ],
+    "path": "ideas/software-development/bug-report-triager.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "calendar-conflict-resolver",
+    "title": "Calendar conflict resolver",
+    "category": "personal-productivity",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "calendar",
+      "scheduling",
+      "pii"
+    ],
+    "path": "ideas/personal-productivity/calendar-conflict-resolver.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "call-transcript-qa-scorer",
+    "title": "Call transcript QA scorer",
+    "category": "customer-support",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "low",
+    "data_leaves_machine": false,
+    "tags": [
+      "quality-assurance",
+      "transcripts",
+      "pii"
+    ],
+    "path": "ideas/customer-support/call-transcript-qa-scorer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "changelog-writer",
+    "title": "Changelog writer",
+    "category": "writing-and-content",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "changelog",
+      "release"
+    ],
+    "path": "ideas/writing-and-content/changelog-writer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "churn-signal-detector",
+    "title": "Churn signal detector",
+    "category": "customer-support",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "churn",
+      "customer-success",
+      "money"
+    ],
+    "path": "ideas/customer-support/churn-signal-detector.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "ci-failure-explainer",
+    "title": "CI failure explainer",
+    "category": "devops-and-automation",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "ci",
+      "logs"
+    ],
+    "path": "ideas/devops-and-automation/ci-failure-explainer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "citation-checker",
+    "title": "Citation checker",
+    "category": "research-and-knowledge",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": true,
+    "tags": [
+      "citations",
+      "references"
+    ],
+    "path": "ideas/research-and-knowledge/citation-checker.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "claim-fact-checker",
+    "title": "Claim fact checker",
+    "category": "research-and-knowledge",
+    "difficulty": "advanced",
+    "local_llm": false,
+    "cost": "paid",
+    "data_leaves_machine": true,
+    "tags": [
+      "fact-check",
+      "web-search"
+    ],
+    "path": "ideas/research-and-knowledge/claim-fact-checker.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "code-migration-assistant",
+    "title": "Code migration assistant",
+    "category": "software-development",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "low",
+    "data_leaves_machine": false,
+    "tags": [
+      "refactoring",
+      "migration"
+    ],
+    "path": "ideas/software-development/code-migration-assistant.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "code-tutor-agent",
+    "title": "Code tutor agent",
+    "category": "education-and-learning",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "tutoring",
+      "programming"
+    ],
+    "path": "ideas/education-and-learning/code-tutor-agent.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "codebase-qa-assistant",
+    "title": "Codebase Q&A assistant",
+    "category": "software-development",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "rag",
+      "code-search"
+    ],
+    "path": "ideas/software-development/codebase-qa-assistant.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "commit-message-writer",
+    "title": "Commit message writer",
+    "category": "software-development",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "git"
+    ],
+    "path": "ideas/software-development/commit-message-writer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "competitor-update-watcher",
+    "title": "Competitor update watcher",
+    "category": "business-and-finance",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": true,
+    "tags": [
+      "competitive-intelligence",
+      "monitoring"
+    ],
+    "path": "ideas/business-and-finance/competitor-update-watcher.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "contract-clause-flagger",
+    "title": "Contract clause flagger",
+    "category": "business-and-finance",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "low",
+    "data_leaves_machine": false,
+    "tags": [
+      "contracts",
+      "legal-review",
+      "pii"
+    ],
+    "path": "ideas/business-and-finance/contract-clause-flagger.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "cost-anomaly-explainer",
+    "title": "Cost anomaly explainer",
+    "category": "devops-and-automation",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "cloud-cost",
+      "finops",
+      "money"
+    ],
+    "path": "ideas/devops-and-automation/cost-anomaly-explainer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "course-material-assistant",
+    "title": "Course material assistant",
+    "category": "education-and-learning",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "rag",
+      "education"
+    ],
+    "path": "ideas/education-and-learning/course-material-assistant.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "cron-job-doctor",
+    "title": "Cron job doctor",
+    "category": "devops-and-automation",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "cron",
+      "debugging"
+    ],
+    "path": "ideas/devops-and-automation/cron-job-doctor.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "csv-explainer",
+    "title": "CSV explainer",
+    "category": "data-and-analytics",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "data",
+      "csv"
+    ],
+    "path": "ideas/data-and-analytics/csv-explainer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "daily-planner-agent",
+    "title": "Daily planner agent",
+    "category": "personal-productivity",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "planning",
+      "tasks"
+    ],
+    "path": "ideas/personal-productivity/daily-planner-agent.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "dashboard-anomaly-narrator",
+    "title": "Dashboard anomaly narrator",
+    "category": "data-and-analytics",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "metrics",
+      "monitoring"
+    ],
+    "path": "ideas/data-and-analytics/dashboard-anomaly-narrator.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "data-catalog-describer",
+    "title": "Data catalog describer",
+    "category": "data-and-analytics",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "metadata",
+      "documentation"
+    ],
+    "path": "ideas/data-and-analytics/data-catalog-describer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "data-quality-reporter",
+    "title": "Data quality reporter",
+    "category": "data-and-analytics",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "data-quality",
+      "testing"
+    ],
+    "path": "ideas/data-and-analytics/data-quality-reporter.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "dependency-update-reviewer",
+    "title": "Dependency update reviewer",
+    "category": "software-development",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "dependencies",
+      "release-notes"
+    ],
+    "path": "ideas/software-development/dependency-update-reviewer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "dependency-vulnerability-triager",
+    "title": "Dependency vulnerability triager",
+    "category": "security-and-privacy",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": true,
+    "tags": [
+      "vulnerabilities",
+      "dependencies",
+      "supply-chain"
+    ],
+    "path": "ideas/security-and-privacy/dependency-vulnerability-triager.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "docker-image-slimmer",
+    "title": "Docker image slimmer",
+    "category": "devops-and-automation",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "docker",
+      "optimization"
+    ],
+    "path": "ideas/devops-and-automation/docker-image-slimmer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "email-triage-assistant",
+    "title": "Email triage assistant",
+    "category": "personal-productivity",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "email",
+      "triage",
+      "pii"
+    ],
+    "path": "ideas/personal-productivity/email-triage-assistant.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "essay-feedback-agent",
+    "title": "Essay feedback agent",
+    "category": "education-and-learning",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "writing",
+      "feedback"
+    ],
+    "path": "ideas/education-and-learning/essay-feedback-agent.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "exam-practice-grader",
+    "title": "Exam practice grader",
+    "category": "education-and-learning",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "grading",
+      "assessment"
+    ],
+    "path": "ideas/education-and-learning/exam-practice-grader.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "expense-category-assistant",
+    "title": "Expense category assistant",
+    "category": "business-and-finance",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "expenses",
+      "classification",
+      "money"
+    ],
+    "path": "ideas/business-and-finance/expense-category-assistant.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "faq-answer-bot",
+    "title": "FAQ answer bot",
+    "category": "customer-support",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "rag",
+      "faq"
+    ],
+    "path": "ideas/customer-support/faq-answer-bot.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "flaky-test-investigator",
+    "title": "Flaky test investigator",
+    "category": "software-development",
+    "difficulty": "advanced",
+    "local_llm": false,
+    "cost": "paid",
+    "data_leaves_machine": true,
+    "tags": [
+      "testing",
+      "ci"
+    ],
+    "path": "ideas/software-development/flaky-test-investigator.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "flashcard-generator",
+    "title": "Flashcard generator",
+    "category": "education-and-learning",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "flashcards",
+      "study"
+    ],
+    "path": "ideas/education-and-learning/flashcard-generator.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "forecasting-sanity-checker",
+    "title": "Forecasting sanity checker",
+    "category": "data-and-analytics",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "statistics",
+      "forecasting"
+    ],
+    "path": "ideas/data-and-analytics/forecasting-sanity-checker.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "habit-check-in-coach",
+    "title": "Habit check-in coach",
+    "category": "personal-productivity",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "habits",
+      "coaching",
+      "health"
+    ],
+    "path": "ideas/personal-productivity/habit-check-in-coach.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "incident-timeline-builder",
+    "title": "Incident timeline builder",
+    "category": "security-and-privacy",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "incident-response",
+      "timeline"
+    ],
+    "path": "ideas/security-and-privacy/incident-timeline-builder.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "infrastructure-drift-explainer",
+    "title": "Infrastructure drift explainer",
+    "category": "devops-and-automation",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "low",
+    "data_leaves_machine": false,
+    "tags": [
+      "infrastructure",
+      "terraform"
+    ],
+    "path": "ideas/devops-and-automation/infrastructure-drift-explainer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "interview-transcript-coder",
+    "title": "Interview transcript coder",
+    "category": "research-and-knowledge",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "qualitative-research",
+      "transcripts",
+      "pii"
+    ],
+    "path": "ideas/research-and-knowledge/interview-transcript-coder.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "invoice-data-extractor",
+    "title": "Invoice data extractor",
+    "category": "business-and-finance",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "invoices",
+      "extraction",
+      "money",
+      "pii"
+    ],
+    "path": "ideas/business-and-finance/invoice-data-extractor.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "issue-to-pull-request-agent",
+    "title": "Issue to pull request agent",
+    "category": "software-development",
+    "difficulty": "advanced",
+    "local_llm": false,
+    "cost": "paid",
+    "data_leaves_machine": true,
+    "tags": [
+      "agents",
+      "git",
+      "automation"
+    ],
+    "path": "ideas/software-development/issue-to-pull-request-agent.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "knowledge-base-gap-finder",
+    "title": "Knowledge base gap finder",
+    "category": "customer-support",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "knowledge-base",
+      "analytics"
+    ],
+    "path": "ideas/customer-support/knowledge-base-gap-finder.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "language-conversation-partner",
+    "title": "Language conversation partner",
+    "category": "education-and-learning",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "language-learning",
+      "speech"
+    ],
+    "path": "ideas/education-and-learning/language-conversation-partner.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "lead-research-assistant",
+    "title": "Lead research assistant",
+    "category": "business-and-finance",
+    "difficulty": "intermediate",
+    "local_llm": false,
+    "cost": "low",
+    "data_leaves_machine": true,
+    "tags": [
+      "sales",
+      "research",
+      "pii"
+    ],
+    "path": "ideas/business-and-finance/lead-research-assistant.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "learning-path-planner",
+    "title": "Learning path planner",
+    "category": "education-and-learning",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "planning",
+      "curriculum"
+    ],
+    "path": "ideas/education-and-learning/learning-path-planner.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "lecture-note-condenser",
+    "title": "Lecture note condenser",
+    "category": "education-and-learning",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "notes",
+      "summarization"
+    ],
+    "path": "ideas/education-and-learning/lecture-note-condenser.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "literature-gap-finder",
+    "title": "Literature gap finder",
+    "category": "research-and-knowledge",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "low",
+    "data_leaves_machine": false,
+    "tags": [
+      "papers",
+      "rag"
+    ],
+    "path": "ideas/research-and-knowledge/literature-gap-finder.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "log-pattern-summarizer",
+    "title": "Log pattern summarizer",
+    "category": "data-and-analytics",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "logs",
+      "summarization"
+    ],
+    "path": "ideas/data-and-analytics/log-pattern-summarizer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "long-document-editor-agent",
+    "title": "Long document editor agent",
+    "category": "writing-and-content",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "low",
+    "data_leaves_machine": false,
+    "tags": [
+      "editing",
+      "long-context"
+    ],
+    "path": "ideas/writing-and-content/long-document-editor-agent.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "market-sizing-checker",
+    "title": "Market sizing checker",
+    "category": "business-and-finance",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "strategy",
+      "estimation"
+    ],
+    "path": "ideas/business-and-finance/market-sizing-checker.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "meeting-action-tracker",
+    "title": "Meeting action tracker",
+    "category": "business-and-finance",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "meetings",
+      "actions"
+    ],
+    "path": "ideas/business-and-finance/meeting-action-tracker.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "meeting-notes-to-knowledge-base",
+    "title": "Meeting notes to knowledge base",
+    "category": "research-and-knowledge",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "notes",
+      "rag",
+      "pii"
+    ],
+    "path": "ideas/research-and-knowledge/meeting-notes-to-knowledge-base.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "meeting-prep-briefer",
+    "title": "Meeting prep briefer",
+    "category": "personal-productivity",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "meetings",
+      "briefing"
+    ],
+    "path": "ideas/personal-productivity/meeting-prep-briefer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "misconception-detector",
+    "title": "Misconception detector",
+    "category": "education-and-learning",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "low",
+    "data_leaves_machine": false,
+    "tags": [
+      "assessment",
+      "diagnostics"
+    ],
+    "path": "ideas/education-and-learning/misconception-detector.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "multilingual-support-translator",
+    "title": "Multilingual support translator",
+    "category": "customer-support",
+    "difficulty": "intermediate",
+    "local_llm": false,
+    "cost": "low",
+    "data_leaves_machine": true,
+    "tags": [
+      "translation",
+      "support"
+    ],
+    "path": "ideas/customer-support/multilingual-support-translator.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "newsletter-digest-builder",
+    "title": "Newsletter digest builder",
+    "category": "writing-and-content",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": true,
+    "tags": [
+      "newsletter",
+      "curation",
+      "rss"
+    ],
+    "path": "ideas/writing-and-content/newsletter-digest-builder.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "notebook-reviewer",
+    "title": "Notebook reviewer",
+    "category": "data-and-analytics",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "notebooks",
+      "code-review"
+    ],
+    "path": "ideas/data-and-analytics/notebook-reviewer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "on-call-handoff-writer",
+    "title": "On-call handoff writer",
+    "category": "devops-and-automation",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "on-call",
+      "handoff"
+    ],
+    "path": "ideas/devops-and-automation/on-call-handoff-writer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "onboarding-email-assistant",
+    "title": "Onboarding email assistant",
+    "category": "customer-support",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "email",
+      "onboarding"
+    ],
+    "path": "ideas/customer-support/onboarding-email-assistant.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "paper-summarizer",
+    "title": "Paper summarizer",
+    "category": "research-and-knowledge",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "papers",
+      "summarization"
+    ],
+    "path": "ideas/research-and-knowledge/paper-summarizer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "patent-prior-art-scout",
+    "title": "Patent prior art scout",
+    "category": "research-and-knowledge",
+    "difficulty": "advanced",
+    "local_llm": false,
+    "cost": "low",
+    "data_leaves_machine": true,
+    "tags": [
+      "patents",
+      "search"
+    ],
+    "path": "ideas/research-and-knowledge/patent-prior-art-scout.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "personal-notes-search",
+    "title": "Personal notes search",
+    "category": "research-and-knowledge",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "rag",
+      "notes"
+    ],
+    "path": "ideas/research-and-knowledge/personal-notes-search.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "phishing-email-explainer",
+    "title": "Phishing email explainer",
+    "category": "security-and-privacy",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "phishing",
+      "email",
+      "pii"
+    ],
+    "path": "ideas/security-and-privacy/phishing-email-explainer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "pii-redactor",
+    "title": "PII redactor",
+    "category": "security-and-privacy",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "privacy",
+      "redaction",
+      "pii"
+    ],
+    "path": "ideas/security-and-privacy/pii-redactor.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "pr-risk-summarizer",
+    "title": "PR risk summarizer",
+    "category": "software-development",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "git",
+      "code-review"
+    ],
+    "path": "ideas/software-development/pr-risk-summarizer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "press-release-fact-checker",
+    "title": "Press release fact checker",
+    "category": "writing-and-content",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "fact-check",
+      "editing"
+    ],
+    "path": "ideas/writing-and-content/press-release-fact-checker.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "privacy-policy-diff-reader",
+    "title": "Privacy policy diff reader",
+    "category": "security-and-privacy",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": true,
+    "tags": [
+      "privacy",
+      "policy"
+    ],
+    "path": "ideas/security-and-privacy/privacy-policy-diff-reader.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "prompt-injection-tester",
+    "title": "Prompt injection tester",
+    "category": "security-and-privacy",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "llm-security",
+      "testing"
+    ],
+    "path": "ideas/security-and-privacy/prompt-injection-tester.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "quiz-builder-from-notes",
+    "title": "Quiz builder from notes",
+    "category": "education-and-learning",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "quizzes",
+      "assessment"
+    ],
+    "path": "ideas/education-and-learning/quiz-builder-from-notes.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "reading-highlights-reviewer",
+    "title": "Reading highlights reviewer",
+    "category": "personal-productivity",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "reading",
+      "spaced-repetition"
+    ],
+    "path": "ideas/personal-productivity/reading-highlights-reviewer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "reading-list-prioritizer",
+    "title": "Reading list prioritizer",
+    "category": "research-and-knowledge",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "reading",
+      "ranking"
+    ],
+    "path": "ideas/research-and-knowledge/reading-list-prioritizer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "receipt-organizer",
+    "title": "Receipt organizer",
+    "category": "personal-productivity",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "receipts",
+      "ocr",
+      "money",
+      "pii"
+    ],
+    "path": "ideas/personal-productivity/receipt-organizer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "refund-policy-checker",
+    "title": "Refund policy checker",
+    "category": "customer-support",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "policy",
+      "money"
+    ],
+    "path": "ideas/customer-support/refund-policy-checker.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "release-notes-compiler",
+    "title": "Release notes compiler",
+    "category": "devops-and-automation",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "release",
+      "git"
+    ],
+    "path": "ideas/devops-and-automation/release-notes-compiler.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "reply-draft-assistant",
+    "title": "Reply draft assistant",
+    "category": "customer-support",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "email",
+      "drafting",
+      "pii"
+    ],
+    "path": "ideas/customer-support/reply-draft-assistant.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "rfp-answer-drafter",
+    "title": "RFP answer drafter",
+    "category": "business-and-finance",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "low",
+    "data_leaves_machine": false,
+    "tags": [
+      "proposals",
+      "rag"
+    ],
+    "path": "ideas/business-and-finance/rfp-answer-drafter.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "runbook-assistant",
+    "title": "Runbook assistant",
+    "category": "devops-and-automation",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "runbooks",
+      "operations",
+      "rag"
+    ],
+    "path": "ideas/devops-and-automation/runbook-assistant.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "sales-call-summarizer",
+    "title": "Sales call summarizer",
+    "category": "business-and-finance",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "sales",
+      "transcripts",
+      "pii"
+    ],
+    "path": "ideas/business-and-finance/sales-call-summarizer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "secret-leak-scanner-explainer",
+    "title": "Secret leak scanner explainer",
+    "category": "security-and-privacy",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "secrets",
+      "scanning"
+    ],
+    "path": "ideas/security-and-privacy/secret-leak-scanner-explainer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "security-question-answerer",
+    "title": "Security questionnaire answerer",
+    "category": "security-and-privacy",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "low",
+    "data_leaves_machine": false,
+    "tags": [
+      "questionnaires",
+      "compliance",
+      "rag"
+    ],
+    "path": "ideas/security-and-privacy/security-question-answerer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "sentiment-escalation-watcher",
+    "title": "Sentiment escalation watcher",
+    "category": "customer-support",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "sentiment",
+      "escalation"
+    ],
+    "path": "ideas/customer-support/sentiment-escalation-watcher.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "seo-brief-builder",
+    "title": "SEO brief builder",
+    "category": "writing-and-content",
+    "difficulty": "intermediate",
+    "local_llm": false,
+    "cost": "low",
+    "data_leaves_machine": true,
+    "tags": [
+      "seo",
+      "research"
+    ],
+    "path": "ideas/writing-and-content/seo-brief-builder.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "social-post-repurposer",
+    "title": "Social post repurposer",
+    "category": "writing-and-content",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "social-media",
+      "repurposing"
+    ],
+    "path": "ideas/writing-and-content/social-post-repurposer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "spreadsheet-cleaner",
+    "title": "Spreadsheet cleaner",
+    "category": "data-and-analytics",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "data-cleaning",
+      "spreadsheets"
+    ],
+    "path": "ideas/data-and-analytics/spreadsheet-cleaner.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "sql-question-answerer",
+    "title": "SQL question answerer",
+    "category": "data-and-analytics",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "sql",
+      "text-to-sql"
+    ],
+    "path": "ideas/data-and-analytics/sql-question-answerer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "style-guide-checker",
+    "title": "Style guide checker",
+    "category": "writing-and-content",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "editing",
+      "style"
+    ],
+    "path": "ideas/writing-and-content/style-guide-checker.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "support-ticket-router",
+    "title": "Support ticket router",
+    "category": "customer-support",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "tickets",
+      "classification",
+      "pii"
+    ],
+    "path": "ideas/customer-support/support-ticket-router.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "survey-response-themer",
+    "title": "Survey response themer",
+    "category": "data-and-analytics",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "surveys",
+      "text-analysis",
+      "pii"
+    ],
+    "path": "ideas/data-and-analytics/survey-response-themer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "task-extractor-from-chats",
+    "title": "Task extractor from chats",
+    "category": "personal-productivity",
+    "difficulty": "beginner",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "chat",
+      "tasks",
+      "pii"
+    ],
+    "path": "ideas/personal-productivity/task-extractor-from-chats.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "test-gap-finder",
+    "title": "Test gap finder",
+    "category": "software-development",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "testing",
+      "coverage"
+    ],
+    "path": "ideas/software-development/test-gap-finder.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "threat-model-assistant",
+    "title": "Threat model assistant",
+    "category": "security-and-privacy",
+    "difficulty": "advanced",
+    "local_llm": true,
+    "cost": "low",
+    "data_leaves_machine": false,
+    "tags": [
+      "threat-modeling",
+      "architecture"
+    ],
+    "path": "ideas/security-and-privacy/threat-model-assistant.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "translation-glossary-keeper",
+    "title": "Translation glossary keeper",
+    "category": "writing-and-content",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "translation",
+      "localization"
+    ],
+    "path": "ideas/writing-and-content/translation-glossary-keeper.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "travel-itinerary-planner",
+    "title": "Travel itinerary planner",
+    "category": "personal-productivity",
+    "difficulty": "intermediate",
+    "local_llm": false,
+    "cost": "low",
+    "data_leaves_machine": true,
+    "tags": [
+      "travel",
+      "planning"
+    ],
+    "path": "ideas/personal-productivity/travel-itinerary-planner.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "voice-memo-organizer",
+    "title": "Voice memo organizer",
+    "category": "personal-productivity",
+    "difficulty": "intermediate",
+    "local_llm": true,
+    "cost": "free",
+    "data_leaves_machine": false,
+    "tags": [
+      "audio",
+      "transcription",
+      "pii"
+    ],
+    "path": "ideas/personal-productivity/voice-memo-organizer.md",
+    "updated": "2026-12-14"
+  },
+  {
+    "slug": "web-research-brief-agent",
+    "title": "Web research brief agent",
+    "category": "research-and-knowledge",
+    "difficulty": "intermediate",
+    "local_llm": false,
+    "cost": "low",
+    "data_leaves_machine": true,
+    "tags": [
+      "web-search",
+      "research"
+    ],
+    "path": "ideas/research-and-knowledge/web-research-brief-agent.md",
+    "updated": "2026-12-14"
+  }
+]

@@ -1,0 +1,17 @@
+[[path]]
+id = "first-agent"
+title = "Path 1: Your first agent (beginner)"
+description = "Small, local, low-risk projects that teach prompting, structured output and checking a model's work."
+slugs = ["csv-explainer", "commit-message-writer", "paper-summarizer", "personal-notes-search", "flashcard-generator", "changelog-writer", "faq-answer-bot", "ci-failure-explainer"]
+
+[[path]]
+id = "tools-and-retrieval"
+title = "Path 2: Tools, retrieval and checks (intermediate)"
+description = "Projects that add retrieval, code-side verification and review steps."
+slugs = ["codebase-qa-assistant", "sql-question-answerer", "data-quality-reporter", "invoice-data-extractor", "pii-redactor", "runbook-assistant", "reply-draft-assistant", "dashboard-anomaly-narrator"]
+
+[[path]]
+id = "careful-autonomy"
+title = "Path 3: Careful autonomy (advanced)"
+description = "Agents that act, test their own work or touch sensitive systems, with limits and approvals."
+slugs = ["code-migration-assistant", "issue-to-pull-request-agent", "flaky-test-investigator", "prompt-injection-tester", "alert-noise-reducer", "browser-task-automation-agent", "contract-clause-flagger", "threat-model-assistant"]

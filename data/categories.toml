@@ -1,0 +1,39 @@
+[[category]]
+slug = "software-development"
+description = "Agents that read, review, test and change code."
+
+[[category]]
+slug = "data-and-analytics"
+description = "Agents that profile, clean, query and explain data."
+
+[[category]]
+slug = "research-and-knowledge"
+description = "Agents that read sources, check claims and organise what you know."
+
+[[category]]
+slug = "customer-support"
+description = "Agents that route tickets, draft replies and find documentation gaps."
+
+[[category]]
+slug = "writing-and-content"
+description = "Agents that outline, edit, check and repurpose text."
+
+[[category]]
+slug = "personal-productivity"
+description = "Agents for your own inbox, calendar, notes and tasks."
+
+[[category]]
+slug = "education-and-learning"
+description = "Agents that help people study, practise and get feedback."
+
+[[category]]
+slug = "business-and-finance"
+description = "Agents for documents, numbers and research in a company."
+
+[[category]]
+slug = "security-and-privacy"
+description = "Agents that find leaks, explain risks and protect personal data."
+
+[[category]]
+slug = "devops-and-automation"
+description = "Agents that explain failures, tame alerts and automate operations."
